@@ -1,6 +1,6 @@
   # Hi From Osman 
 
-  ### Junior Web Developer based in Pau, France 🇫🇷 | Open to Apprenticeship / Internship / Junior Opportunities
+  ### Junior Web Developer based in Pau, France  | Open to Apprenticeship / Internship / Junior Opportunities
 
    [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osmanadam-dev)
    [![Codepen](https://img.shields.io/badge/Codepen-000000?style=flat&logo=Codepen&logoColor=white)](https://codepen.io/osmanadam-dev)
