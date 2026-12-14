@@ -16,14 +16,14 @@
   ## 👋 About Me
 
  <p>
-  I'm a junior web developer based in Pau, France, currently looking for an apprenticeship, internship, or junior developer role. I hold a  Développeur Web diploma (2018), and before moving into tech I worked across delivery driving, electrical work, and commerce — experience that's given me a strong work ethic and an ability to adapt quickly to new environments.
+  I'm a junior web developer based in Pau, France, currently looking for an apprenticeship, internship, or junior developer role. I hold a Développeur Web diploma (2018), and before moving into tech I worked across delivery driving, electrical work, and commerce — experience that's given me a strong work ethic and an ability to adapt quickly to new environments.
  </p>
 
 I'm multilingual — French, English, and Arabic — and I bring a multicultural perspective shaped by experience across Sudan and France.
 
-- 🌍 Currently building a multilingual e-book platform (Arabic / English / French) with dedicated pages by book category.
+- 🌍 Building Quran-Karim, an AI-powered Quran platform with multilingual reading, audio, Tafsir, Tajweed, and study tools.
 - 🧠 Focused on JavaScript, event-driven architecture, and AI integration in web apps.
-- 🎥 I create developer-focused content**, sharing what I learn as I grow.
+- 🎥 I create developer-focused content, sharing what I learn as I grow.
 - 🏍️ Outside of code, I'm into petrol-powered scooters/cyclomoteurs.
 - 💬 Ask me about web development, AI tools, or my journey into tech.
 
@@ -58,7 +58,7 @@ const osman = {
     interests: ["Event-driven architecture", "AI integration"],
     tools: ["Git", "VSCode", "PowerShell", "Figma"],
   },
-  currentProject: "Multilingual e-book platform (AR / EN / FR)",
+  currentProject: "Quran-Karim",
   status: "Open to apprenticeship, internship, or junior roles",
 };
 ```
@@ -68,16 +68,16 @@ const osman = {
 <div align="center">
 <a href="https://github.com/osmanadam-dev">
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osmanadam-dev&theme=prussian" width="90%">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=osmanadam-dev&theme=prussian" width="40%">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=osmanadam-dev&theme=prussian" width="40%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osmanadam-dev&theme=prussian" width="90%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=osmanadam-dev&theme=prussian" width="40%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=osmanadam-dev&theme=prussian" width="40%">
 
 </a>
 
 <details>
   <summary>More stats</summary>
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=osmanadam-dev&theme=prussian" width="32.5%">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=osmanadam-dev&theme=prussian&utcOffset=8" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=osmanadam-dev&theme=prussian" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=osmanadam-dev&theme=prussian&utcOffset=1" width="32.5%">
 </details>
 
 </div>
