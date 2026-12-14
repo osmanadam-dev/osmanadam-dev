@@ -5,7 +5,7 @@
    [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osmanadam-dev)
    [![Codepen](https://img.shields.io/badge/Codepen-000000?style=flat&logo=Codepen&logoColor=white)](https://codepen.io/osmanadam-dev)
    [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:karpol881@hotmail.com)
-   [![Links](https://img.shields.io/badge/Portfolio%20%2F%20Links-339933?style=flat&logo=linktree&logoColor=white)](https://lnk.bio/osmanadam-dev)
+   [![Portfolio](https://img.shields.io/badge/Portfolio-339933?style=flat&logo=github&logoColor=white)](https://osmanadam-dev.github.io/portfolio/)
 
    ![Totals Hits](https://komarev.com/ghpvc/?username=osmanadam-dev&style=flat&color=orange&label=PROFILE+VIEWS)
 
